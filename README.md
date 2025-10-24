@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Customer Churn Prediction Dashboard
 
 An interactive web application for predicting customer churn using machine learning, built with Streamlit and Python.
@@ -105,3 +106,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 Feel free to contribute to this project by submitting issues or pull requests!
+=======
+# ey_project2
+>>>>>>> d52ca5960af84d6b0b6846198c6369a460287c23
